@@ -1,0 +1,14 @@
+{
+    "freefire": {
+        "tournament_code": "FF2024XYZ",
+        "password": "freefire123"
+    },
+    "bgmi": {
+        "tournament_code": "BGMI2024ABC",
+        "password": "bgmi456"
+    },
+    "minecraft": {
+        "tournament_code": "MC2024DEF",
+        "password": "minecraft789"
+    }
+}
