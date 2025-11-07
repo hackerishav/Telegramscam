@@ -159,7 +159,7 @@ function handleGameSelection($chatId, $userId, $game, $userBalance) {
 function sendAddMoneyMenu($chatId) {
     global $apiUrl;
     // Replace with your actual QR code URL
-    $qrCodeUrl = 'https://via.placeholder.com/300/000000/FFFFFF/?text=Scan+to+Pay+INR';
+    $qrCodeUrl = 'https://ik.imagekit.io/hgwrii1ua/IMG_20251107_140714.jpg?updatedAt=1762504796836';
 
     $keyboard = [
         'inline_keyboard' => [
